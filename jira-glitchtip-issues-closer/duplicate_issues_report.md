@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-11-28 04:13:03
+**Generated:** 2026-11-29 04:13:56
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -13,8 +13,8 @@
 | Metric | Value |
 |--------|-------|
 | Projects with duplicates | 10 |
-| Total duplicate groups | 24 |
-| Total issues in groups | 72 |
+| Total duplicate groups | 23 |
+| Total issues in groups | 70 |
 | Total events affected | 0 |
 
 ---
@@ -22,7 +22,7 @@
 ## Table of Contents
 
 - [archive-sync](#archive-sync) - 1 groups, 2 issues
-- [ccx-notification-service](#ccx-notification-service) - 4 groups, 11 issues
+- [ccx-notification-service](#ccx-notification-service) - 3 groups, 9 issues
 - [ccx-notification-writer](#ccx-notification-writer) - 2 groups, 5 issues
 - [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 3 groups, 8 issues
 - [dvo-writer](#dvo-writer) - 3 groups, 9 issues
@@ -55,8 +55,8 @@
 
 ## ccx-notification-service
 
-**Duplicate Groups:** 4
-**Issues in Groups:** 11
+**Duplicate Groups:** 3
+**Issues in Groups:** 9
 **Total Events:** 0
 
 ### 🟢 LOW: Error: dial tcp ...: connect: connection refused
@@ -72,19 +72,6 @@
 | #4854274 | 1,125 | Error: dial tcp 10.0.216.215:5432: connect: connection re... | [View](https://glitchtip.devshift.net/ccx/issues/4854274) |
 
 **Recommendation:** Consider merging into [#4408130](https://glitchtip.devshift.net/ccx/issues/4408130) (highest event count)
-
----
-
-### 🟢 LOW: Error: Post \'...': readfrom tc…
-
-**Issues:** 2 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #3997223 | 557 | Error: Post \"http://insights-content-template-renderer-s... | [View](https://glitchtip.devshift.net/ccx/issues/3997223) |
-| #4649219 | 3 | Error: Get \"http://ccx-insights-content-service:10000/ap... | [View](https://glitchtip.devshift.net/ccx/issues/4649219) |
-
-**Recommendation:** Consider merging into [#3997223](https://glitchtip.devshift.net/ccx/issues/3997223) (highest event count)
 
 ---
 
