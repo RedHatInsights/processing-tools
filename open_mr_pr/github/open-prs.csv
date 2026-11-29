@@ -1,6 +1,6 @@
 repo,pr_id,title,date_created,url,author,ci_status,draft_status
+insights-results-smart-proxy,1888,Update Ruby dependencies,2026-11-28T04:45:20Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1888,app/red-hat-konflux,failed,ready
 ocp-advisor-frontend,1250,chore(deps): lock file maintenance,2026-11-28T01:30:54Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1250,app/red-hat-konflux,ok,ready
-insights-results-aggregator,2802,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v44.261.2,2026-11-28T01:27:28Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2802,app/red-hat-konflux,failed,ready
 insights-results-smart-proxy,1885,Update Go dependencies,2026-11-27T00:38:44Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1885,app/red-hat-konflux,failed,ready
 insights-results-smart-proxy,1883,Update Pre-commit hooks,2026-11-21T03:03:48Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1883,app/red-hat-konflux,failed,ready
 insights-results-aggregator-mock,955,Restore YAML v3 dependency for viper compatibility,2026-11-09T10:16:57Z,https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/955,platex-rehor-bot,ok,draft
