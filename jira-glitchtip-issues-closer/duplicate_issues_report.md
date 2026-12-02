@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-01 04:18:14
+**Generated:** 2026-12-02 04:17:50
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -245,6 +245,7 @@
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
+| #4975049 | 2 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4975049) |
 | #4974959 | 512 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974959) |
 | #4975050 | 2 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4975050) |
 | #4974960 | 192 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974960) |
@@ -254,9 +255,8 @@
 | #4974999 | 2 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974999) |
 | #4975051 | 4 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4975051) |
 | #4974985 | 4 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974985) |
-| #4975049 | 1 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4975049) |
 
-**Recommendation:** Consider merging into [#4974959](https://glitchtip.devshift.net/ccx/issues/4974959) (highest event count)
+**Recommendation:** Consider merging into [#4975049](https://glitchtip.devshift.net/ccx/issues/4975049) (highest event count)
 
 ---
 
@@ -387,9 +387,9 @@
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
-| #5016466 | 15 | Error: i/o timeout | [View](https://glitchtip.devshift.net/ccx/issues/5016466) |
-| #5016464 | 15 | Error: i/o timeout | [View](https://glitchtip.devshift.net/ccx/issues/5016464) |
-| #5016465 | 15 | Error: i/o timeout | [View](https://glitchtip.devshift.net/ccx/issues/5016465) |
+| #5016466 | 2,574 | Error: i/o timeout | [View](https://glitchtip.devshift.net/ccx/issues/5016466) |
+| #5016464 | 2,574 | Error: i/o timeout | [View](https://glitchtip.devshift.net/ccx/issues/5016464) |
+| #5016465 | 2,574 | Error: i/o timeout | [View](https://glitchtip.devshift.net/ccx/issues/5016465) |
 
 **Recommendation:** Consider merging into [#5016466](https://glitchtip.devshift.net/ccx/issues/5016466) (highest event count)
 
