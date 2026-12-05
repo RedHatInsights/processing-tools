@@ -1,7 +1,9 @@
 repo,pr_id,title,date_created,url,author,ci_status,draft_status
-ccx-notification-service,1302,Update the references and document the aggregator database,2026-12-03T23:37:17Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1302,Bee-lee,ok,ready
-ccx-notification-service,1301,Document which rules each notification target sends,2026-12-03T23:17:09Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1301,Bee-lee,ok,ready
-ccx-notification-service,1300,Describe how notifications-backend delivers the events,2026-12-03T23:02:51Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1300,Bee-lee,ok,ready
+ocp-advisor-frontend,1255,chore(deps): lock file maintenance,2026-12-05T01:54:05Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1255,app/red-hat-konflux,ok,ready
+insights-results-aggregator-exporter,1053,chore(deps): update go dependencies,2026-12-05T01:52:44Z,https://github.com/RedHatInsights/insights-results-aggregator-exporter/pull/1053,app/red-hat-konflux,ok,ready
+ocp-advisor-frontend,1254,fix(deps): update npm minor and patch dependencies,2026-12-05T01:52:44Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1254,app/red-hat-konflux,ok,ready
+insights-results-smart-proxy,1897,Update Pre-commit hooks,2026-12-05T01:41:38Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1897,app/red-hat-konflux,failed,ready
+insights-results-smart-proxy,1896,Update Go dependencies,2026-12-05T01:39:29Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1896,app/red-hat-konflux,failed,ready
 insights-results-aggregator-mock,955,Restore YAML v3 dependency for viper compatibility,2026-11-09T10:16:57Z,https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/955,platex-rehor-bot,ok,draft
 ccx-notification-service,1271,[CCXDEV-16563] add aggregator database configuration to Clowdapp,2026-08-07T13:37:22Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1271,Bee-lee,failed,draft
 insights-operator-gathering-conditions-service,371,Drop legacy building,2025-03-28T12:35:04Z,https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/371,ikerreyes,failed,draft
