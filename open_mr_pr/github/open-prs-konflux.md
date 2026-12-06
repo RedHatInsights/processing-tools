@@ -1,11 +1,13 @@
 # Open Pull Requests (Konflux)
 
-*Last updated: 2026-12-05 04:08:29*
+*Last updated: 2026-12-06 04:08:13*
 
-**Total Konflux PRs: 5**
+**Total Konflux PRs: 7**
 
 | Repo | PR | Title | Created | Author | CI Status | Draft |
 |------|-------|-------|---------|--------|-----------|-------|
+| insights-results-aggregator-mock | [995](https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/995) | Update dependency org.clojure:clojure to v1.12.8 | 2026-12-06 | app/red-hat-konflux | ✅ ok | ready |
+| insights-results-smart-proxy | [1898](https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1898) | Update Ruby dependencies | 2026-12-05 | app/red-hat-konflux | ❌ failed | ready |
 | ocp-advisor-frontend | [1255](https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1255) | chore(deps): lock file maintenance | 2026-12-05 | app/red-hat-konflux | ✅ ok | ready |
 | insights-results-aggregator-exporter | [1053](https://github.com/RedHatInsights/insights-results-aggregator-exporter/pull/1053) | chore(deps): update go dependencies | 2026-12-05 | app/red-hat-konflux | ✅ ok | ready |
 | ocp-advisor-frontend | [1254](https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1254) | fix(deps): update npm minor and patch dependencies | 2026-12-05 | app/red-hat-konflux | ✅ ok | ready |
