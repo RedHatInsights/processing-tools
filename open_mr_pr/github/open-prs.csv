@@ -1,4 +1,6 @@
 repo,pr_id,title,date_created,url,author,ci_status,draft_status
+insights-results-aggregator-mock,995,Update dependency org.clojure:clojure to v1.12.8,2026-12-06T00:37:11Z,https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/995,app/red-hat-konflux,ok,ready
+insights-results-smart-proxy,1898,Update Ruby dependencies,2026-12-05T04:42:20Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1898,app/red-hat-konflux,failed,ready
 ocp-advisor-frontend,1255,chore(deps): lock file maintenance,2026-12-05T01:54:05Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1255,app/red-hat-konflux,ok,ready
 insights-results-aggregator-exporter,1053,chore(deps): update go dependencies,2026-12-05T01:52:44Z,https://github.com/RedHatInsights/insights-results-aggregator-exporter/pull/1053,app/red-hat-konflux,ok,ready
 ocp-advisor-frontend,1254,fix(deps): update npm minor and patch dependencies,2026-12-05T01:52:44Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1254,app/red-hat-konflux,ok,ready
