@@ -1,6 +1,6 @@
 # Glitchtip <-> Jira integration checker
 
-*Last updated: 2026-12-06 04:09:14 UTC*
+*Last updated: 2026-12-07 04:10:59 UTC*
 
 ## Open Jira issues for Glitchtip events
 
@@ -8,77 +8,77 @@
 
 | Jira | Glitchtip | Days since last event |
 |------|-----------|----------------------|
-| [CCXDEV-17152](https://redhat.atlassian.net/browse/CCXDEV-17152) | [Link](https://glitchtip.devshift.net/ccx/issues/5009306) | 10 |
-| [CCXDEV-17128](https://redhat.atlassian.net/browse/CCXDEV-17128) | [Link](https://glitchtip.devshift.net/ccx/issues/5006572) | 11 |
-| [CCXDEV-17121](https://redhat.atlassian.net/browse/CCXDEV-17121) | [Link](https://glitchtip.devshift.net/ccx/issues/4992654) | 9 |
-| [CCXDEV-17120](https://redhat.atlassian.net/browse/CCXDEV-17120) | [Link](https://glitchtip.devshift.net/ccx/issues/4992652) | 9 |
-| [CCXDEV-17119](https://redhat.atlassian.net/browse/CCXDEV-17119) | [Link](https://glitchtip.devshift.net/ccx/issues/4992259) | 9 |
-| [CCXDEV-17086](https://redhat.atlassian.net/browse/CCXDEV-17086) | [Link](https://glitchtip.devshift.net/ccx/issues/4976627) | 17 |
-| [CCXDEV-17084](https://redhat.atlassian.net/browse/CCXDEV-17084) | [Link](https://glitchtip.devshift.net/ccx/issues/4975762) | 18 |
-| [CCXDEV-17082](https://redhat.atlassian.net/browse/CCXDEV-17082) | [Link](https://glitchtip.devshift.net/ccx/issues/4975051) | 18 |
-| [CCXDEV-17080](https://redhat.atlassian.net/browse/CCXDEV-17080) | [Link](https://glitchtip.devshift.net/ccx/issues/4975050) | 10 |
-| [CCXDEV-17079](https://redhat.atlassian.net/browse/CCXDEV-17079) | [Link](https://glitchtip.devshift.net/ccx/issues/4975000) | 18 |
-| [CCXDEV-17078](https://redhat.atlassian.net/browse/CCXDEV-17078) | [Link](https://glitchtip.devshift.net/ccx/issues/4974999) | 18 |
-| [CCXDEV-17077](https://redhat.atlassian.net/browse/CCXDEV-17077) | [Link](https://glitchtip.devshift.net/ccx/issues/4974997) | 18 |
-| [CCXDEV-17076](https://redhat.atlassian.net/browse/CCXDEV-17076) | [Link](https://glitchtip.devshift.net/ccx/issues/4974998) | 18 |
-| [CCXDEV-17075](https://redhat.atlassian.net/browse/CCXDEV-17075) | [Link](https://glitchtip.devshift.net/ccx/issues/4974985) | 18 |
-| [CCXDEV-17074](https://redhat.atlassian.net/browse/CCXDEV-17074) | [Link](https://glitchtip.devshift.net/ccx/issues/4974959) | 10 |
-| [CCXDEV-17073](https://redhat.atlassian.net/browse/CCXDEV-17073) | [Link](https://glitchtip.devshift.net/ccx/issues/4974960) | 18 |
-| [CCXDEV-17070](https://redhat.atlassian.net/browse/CCXDEV-17070) | [Link](https://glitchtip.devshift.net/ccx/issues/4969701) | 19 |
-| [CCXDEV-17069](https://redhat.atlassian.net/browse/CCXDEV-17069) | [Link](https://glitchtip.devshift.net/ccx/issues/4969333) | 19 |
-| [CCXDEV-17068](https://redhat.atlassian.net/browse/CCXDEV-17068) | [Link](https://glitchtip.devshift.net/ccx/issues/4965656) | 18 |
-| [CCXDEV-17067](https://redhat.atlassian.net/browse/CCXDEV-17067) | [Link](https://glitchtip.devshift.net/ccx/issues/4965657) | 17 |
-| [CCXDEV-17066](https://redhat.atlassian.net/browse/CCXDEV-17066) | [Link](https://glitchtip.devshift.net/ccx/issues/4939776) | 21 |
-| [CCXDEV-17065](https://redhat.atlassian.net/browse/CCXDEV-17065) | [Link](https://glitchtip.devshift.net/ccx/issues/4939113) | 21 |
-| [CCXDEV-17064](https://redhat.atlassian.net/browse/CCXDEV-17064) | [Link](https://glitchtip.devshift.net/ccx/issues/4939109) | 21 |
-| [CCXDEV-17063](https://redhat.atlassian.net/browse/CCXDEV-17063) | [Link](https://glitchtip.devshift.net/ccx/issues/4793832) | 22 |
-| [CCXDEV-17062](https://redhat.atlassian.net/browse/CCXDEV-17062) | [Link](https://glitchtip.devshift.net/ccx/issues/4794006) | 22 |
-| [CCXDEV-17061](https://redhat.atlassian.net/browse/CCXDEV-17061) | [Link](https://glitchtip.devshift.net/ccx/issues/4793831) | 22 |
-| [CCXDEV-17060](https://redhat.atlassian.net/browse/CCXDEV-17060) | [Link](https://glitchtip.devshift.net/ccx/issues/4937434) | 22 |
-| [CCXDEV-17059](https://redhat.atlassian.net/browse/CCXDEV-17059) | [Link](https://glitchtip.devshift.net/ccx/issues/4933128) | 21 |
-| [CCXDEV-17058](https://redhat.atlassian.net/browse/CCXDEV-17058) | [Link](https://glitchtip.devshift.net/ccx/issues/4933130) | 21 |
-| [CCXDEV-17043](https://redhat.atlassian.net/browse/CCXDEV-17043) | [Link](https://glitchtip.devshift.net/ccx/issues/4921411) | 7 |
-| [CCXDEV-17038](https://redhat.atlassian.net/browse/CCXDEV-17038) | [Link](https://glitchtip.devshift.net/ccx/issues/4904816) | 29 |
-| [CCXDEV-17032](https://redhat.atlassian.net/browse/CCXDEV-17032) | [Link](https://glitchtip.devshift.net/ccx/issues/4901601) | 30 |
-| [CCXDEV-17031](https://redhat.atlassian.net/browse/CCXDEV-17031) | [Link](https://glitchtip.devshift.net/ccx/issues/4901599) | 30 |
-| [CCXDEV-17025](https://redhat.atlassian.net/browse/CCXDEV-17025) | [Link](https://glitchtip.devshift.net/ccx/issues/4887263) | 31 |
-| [CCXDEV-17024](https://redhat.atlassian.net/browse/CCXDEV-17024) | [Link](https://glitchtip.devshift.net/ccx/issues/4887264) | 31 |
-| [CCXDEV-17019](https://redhat.atlassian.net/browse/CCXDEV-17019) | [Link](https://glitchtip.devshift.net/ccx/issues/4885891) | 31 |
-| [CCXDEV-17018](https://redhat.atlassian.net/browse/CCXDEV-17018) | [Link](https://glitchtip.devshift.net/ccx/issues/4885890) | 31 |
-| [CCXDEV-17013](https://redhat.atlassian.net/browse/CCXDEV-17013) | [Link](https://glitchtip.devshift.net/ccx/issues/4881803) | 11 |
-| [CCXDEV-17012](https://redhat.atlassian.net/browse/CCXDEV-17012) | [Link](https://glitchtip.devshift.net/ccx/issues/4881799) | 22 |
-| [CCXDEV-16989](https://redhat.atlassian.net/browse/CCXDEV-16989) | [Link](https://glitchtip.devshift.net/ccx/issues/4854273) | 37 |
-| [CCXDEV-16988](https://redhat.atlassian.net/browse/CCXDEV-16988) | [Link](https://glitchtip.devshift.net/ccx/issues/4854274) | 37 |
-| [CCXDEV-16987](https://redhat.atlassian.net/browse/CCXDEV-16987) | [Link](https://glitchtip.devshift.net/ccx/issues/4852266) | 37 |
-| [CCXDEV-16986](https://redhat.atlassian.net/browse/CCXDEV-16986) | [Link](https://glitchtip.devshift.net/ccx/issues/4852265) | 18 |
-| [CCXDEV-16985](https://redhat.atlassian.net/browse/CCXDEV-16985) | [Link](https://glitchtip.devshift.net/ccx/issues/4852264) | 37 |
+| [CCXDEV-17152](https://redhat.atlassian.net/browse/CCXDEV-17152) | [Link](https://glitchtip.devshift.net/ccx/issues/5009306) | 11 |
+| [CCXDEV-17128](https://redhat.atlassian.net/browse/CCXDEV-17128) | [Link](https://glitchtip.devshift.net/ccx/issues/5006572) | 12 |
+| [CCXDEV-17121](https://redhat.atlassian.net/browse/CCXDEV-17121) | [Link](https://glitchtip.devshift.net/ccx/issues/4992654) | 10 |
+| [CCXDEV-17120](https://redhat.atlassian.net/browse/CCXDEV-17120) | [Link](https://glitchtip.devshift.net/ccx/issues/4992652) | 10 |
+| [CCXDEV-17119](https://redhat.atlassian.net/browse/CCXDEV-17119) | [Link](https://glitchtip.devshift.net/ccx/issues/4992259) | 10 |
+| [CCXDEV-17086](https://redhat.atlassian.net/browse/CCXDEV-17086) | [Link](https://glitchtip.devshift.net/ccx/issues/4976627) | 18 |
+| [CCXDEV-17084](https://redhat.atlassian.net/browse/CCXDEV-17084) | [Link](https://glitchtip.devshift.net/ccx/issues/4975762) | 19 |
+| [CCXDEV-17082](https://redhat.atlassian.net/browse/CCXDEV-17082) | [Link](https://glitchtip.devshift.net/ccx/issues/4975051) | 19 |
+| [CCXDEV-17080](https://redhat.atlassian.net/browse/CCXDEV-17080) | [Link](https://glitchtip.devshift.net/ccx/issues/4975050) | 11 |
+| [CCXDEV-17079](https://redhat.atlassian.net/browse/CCXDEV-17079) | [Link](https://glitchtip.devshift.net/ccx/issues/4975000) | 19 |
+| [CCXDEV-17078](https://redhat.atlassian.net/browse/CCXDEV-17078) | [Link](https://glitchtip.devshift.net/ccx/issues/4974999) | 19 |
+| [CCXDEV-17077](https://redhat.atlassian.net/browse/CCXDEV-17077) | [Link](https://glitchtip.devshift.net/ccx/issues/4974997) | 19 |
+| [CCXDEV-17076](https://redhat.atlassian.net/browse/CCXDEV-17076) | [Link](https://glitchtip.devshift.net/ccx/issues/4974998) | 19 |
+| [CCXDEV-17075](https://redhat.atlassian.net/browse/CCXDEV-17075) | [Link](https://glitchtip.devshift.net/ccx/issues/4974985) | 19 |
+| [CCXDEV-17074](https://redhat.atlassian.net/browse/CCXDEV-17074) | [Link](https://glitchtip.devshift.net/ccx/issues/4974959) | 11 |
+| [CCXDEV-17073](https://redhat.atlassian.net/browse/CCXDEV-17073) | [Link](https://glitchtip.devshift.net/ccx/issues/4974960) | 19 |
+| [CCXDEV-17070](https://redhat.atlassian.net/browse/CCXDEV-17070) | [Link](https://glitchtip.devshift.net/ccx/issues/4969701) | 20 |
+| [CCXDEV-17069](https://redhat.atlassian.net/browse/CCXDEV-17069) | [Link](https://glitchtip.devshift.net/ccx/issues/4969333) | 20 |
+| [CCXDEV-17068](https://redhat.atlassian.net/browse/CCXDEV-17068) | [Link](https://glitchtip.devshift.net/ccx/issues/4965656) | 19 |
+| [CCXDEV-17067](https://redhat.atlassian.net/browse/CCXDEV-17067) | [Link](https://glitchtip.devshift.net/ccx/issues/4965657) | 18 |
+| [CCXDEV-17066](https://redhat.atlassian.net/browse/CCXDEV-17066) | [Link](https://glitchtip.devshift.net/ccx/issues/4939776) | 22 |
+| [CCXDEV-17065](https://redhat.atlassian.net/browse/CCXDEV-17065) | [Link](https://glitchtip.devshift.net/ccx/issues/4939113) | 22 |
+| [CCXDEV-17064](https://redhat.atlassian.net/browse/CCXDEV-17064) | [Link](https://glitchtip.devshift.net/ccx/issues/4939109) | 22 |
+| [CCXDEV-17063](https://redhat.atlassian.net/browse/CCXDEV-17063) | [Link](https://glitchtip.devshift.net/ccx/issues/4793832) | 23 |
+| [CCXDEV-17062](https://redhat.atlassian.net/browse/CCXDEV-17062) | [Link](https://glitchtip.devshift.net/ccx/issues/4794006) | 23 |
+| [CCXDEV-17061](https://redhat.atlassian.net/browse/CCXDEV-17061) | [Link](https://glitchtip.devshift.net/ccx/issues/4793831) | 23 |
+| [CCXDEV-17060](https://redhat.atlassian.net/browse/CCXDEV-17060) | [Link](https://glitchtip.devshift.net/ccx/issues/4937434) | 23 |
+| [CCXDEV-17059](https://redhat.atlassian.net/browse/CCXDEV-17059) | [Link](https://glitchtip.devshift.net/ccx/issues/4933128) | 22 |
+| [CCXDEV-17058](https://redhat.atlassian.net/browse/CCXDEV-17058) | [Link](https://glitchtip.devshift.net/ccx/issues/4933130) | 22 |
+| [CCXDEV-17043](https://redhat.atlassian.net/browse/CCXDEV-17043) | [Link](https://glitchtip.devshift.net/ccx/issues/4921411) | 8 |
+| [CCXDEV-17038](https://redhat.atlassian.net/browse/CCXDEV-17038) | [Link](https://glitchtip.devshift.net/ccx/issues/4904816) | 30 |
+| [CCXDEV-17032](https://redhat.atlassian.net/browse/CCXDEV-17032) | [Link](https://glitchtip.devshift.net/ccx/issues/4901601) | 31 |
+| [CCXDEV-17031](https://redhat.atlassian.net/browse/CCXDEV-17031) | [Link](https://glitchtip.devshift.net/ccx/issues/4901599) | 31 |
+| [CCXDEV-17025](https://redhat.atlassian.net/browse/CCXDEV-17025) | [Link](https://glitchtip.devshift.net/ccx/issues/4887263) | 32 |
+| [CCXDEV-17024](https://redhat.atlassian.net/browse/CCXDEV-17024) | [Link](https://glitchtip.devshift.net/ccx/issues/4887264) | 32 |
+| [CCXDEV-17019](https://redhat.atlassian.net/browse/CCXDEV-17019) | [Link](https://glitchtip.devshift.net/ccx/issues/4885891) | 32 |
+| [CCXDEV-17018](https://redhat.atlassian.net/browse/CCXDEV-17018) | [Link](https://glitchtip.devshift.net/ccx/issues/4885890) | 32 |
+| [CCXDEV-17013](https://redhat.atlassian.net/browse/CCXDEV-17013) | [Link](https://glitchtip.devshift.net/ccx/issues/4881803) | 12 |
+| [CCXDEV-17012](https://redhat.atlassian.net/browse/CCXDEV-17012) | [Link](https://glitchtip.devshift.net/ccx/issues/4881799) | 23 |
+| [CCXDEV-16989](https://redhat.atlassian.net/browse/CCXDEV-16989) | [Link](https://glitchtip.devshift.net/ccx/issues/4854273) | N/A |
+| [CCXDEV-16988](https://redhat.atlassian.net/browse/CCXDEV-16988) | [Link](https://glitchtip.devshift.net/ccx/issues/4854274) | N/A |
+| [CCXDEV-16987](https://redhat.atlassian.net/browse/CCXDEV-16987) | [Link](https://glitchtip.devshift.net/ccx/issues/4852266) | N/A |
+| [CCXDEV-16986](https://redhat.atlassian.net/browse/CCXDEV-16986) | [Link](https://glitchtip.devshift.net/ccx/issues/4852265) | 19 |
+| [CCXDEV-16985](https://redhat.atlassian.net/browse/CCXDEV-16985) | [Link](https://glitchtip.devshift.net/ccx/issues/4852264) | N/A |
 | [CCXDEV-16979](https://redhat.atlassian.net/browse/CCXDEV-16979) | [Link](https://glitchtip.devshift.net/ccx/issues/4844590) | N/A |
 | [CCXDEV-16935](https://redhat.atlassian.net/browse/CCXDEV-16935) | [Link](https://glitchtip.devshift.net/ccx/issues/4801494) | N/A |
-| [CCXDEV-16934](https://redhat.atlassian.net/browse/CCXDEV-16934) | [Link](https://glitchtip.devshift.net/ccx/issues/4793834) | 22 |
-| [CCXDEV-16933](https://redhat.atlassian.net/browse/CCXDEV-16933) | [Link](https://glitchtip.devshift.net/ccx/issues/4793835) | 22 |
-| [CCXDEV-16932](https://redhat.atlassian.net/browse/CCXDEV-16932) | [Link](https://glitchtip.devshift.net/ccx/issues/4793833) | 22 |
-| [CCXDEV-16931](https://redhat.atlassian.net/browse/CCXDEV-16931) | [Link](https://glitchtip.devshift.net/ccx/issues/4793836) | 22 |
-| [CCXDEV-16930](https://redhat.atlassian.net/browse/CCXDEV-16930) | [Link](https://glitchtip.devshift.net/ccx/issues/4793697) | 22 |
-| [CCXDEV-16929](https://redhat.atlassian.net/browse/CCXDEV-16929) | [Link](https://glitchtip.devshift.net/ccx/issues/4793704) | 22 |
+| [CCXDEV-16934](https://redhat.atlassian.net/browse/CCXDEV-16934) | [Link](https://glitchtip.devshift.net/ccx/issues/4793834) | 23 |
+| [CCXDEV-16933](https://redhat.atlassian.net/browse/CCXDEV-16933) | [Link](https://glitchtip.devshift.net/ccx/issues/4793835) | 23 |
+| [CCXDEV-16932](https://redhat.atlassian.net/browse/CCXDEV-16932) | [Link](https://glitchtip.devshift.net/ccx/issues/4793833) | 23 |
+| [CCXDEV-16931](https://redhat.atlassian.net/browse/CCXDEV-16931) | [Link](https://glitchtip.devshift.net/ccx/issues/4793836) | 23 |
+| [CCXDEV-16930](https://redhat.atlassian.net/browse/CCXDEV-16930) | [Link](https://glitchtip.devshift.net/ccx/issues/4793697) | 23 |
+| [CCXDEV-16929](https://redhat.atlassian.net/browse/CCXDEV-16929) | [Link](https://glitchtip.devshift.net/ccx/issues/4793704) | 23 |
 | [CCXDEV-16928](https://redhat.atlassian.net/browse/CCXDEV-16928) | [Link](https://glitchtip.devshift.net/ccx/issues/4793311) | N/A |
 | [CCXDEV-16927](https://redhat.atlassian.net/browse/CCXDEV-16927) | [Link](https://glitchtip.devshift.net/ccx/issues/4793249) | N/A |
-| [CCXDEV-16926](https://redhat.atlassian.net/browse/CCXDEV-16926) | [Link](https://glitchtip.devshift.net/ccx/issues/4793121) | 22 |
-| [CCXDEV-16925](https://redhat.atlassian.net/browse/CCXDEV-16925) | [Link](https://glitchtip.devshift.net/ccx/issues/4793109) | 22 |
+| [CCXDEV-16926](https://redhat.atlassian.net/browse/CCXDEV-16926) | [Link](https://glitchtip.devshift.net/ccx/issues/4793121) | 23 |
+| [CCXDEV-16925](https://redhat.atlassian.net/browse/CCXDEV-16925) | [Link](https://glitchtip.devshift.net/ccx/issues/4793109) | 23 |
 | [CCXDEV-16914](https://redhat.atlassian.net/browse/CCXDEV-16914) | [Link](https://glitchtip.devshift.net/ccx/issues/4782079) | N/A |
-| [CCXDEV-16907](https://redhat.atlassian.net/browse/CCXDEV-16907) | [Link](https://glitchtip.devshift.net/ccx/issues/4781142) | 30 |
+| [CCXDEV-16907](https://redhat.atlassian.net/browse/CCXDEV-16907) | [Link](https://glitchtip.devshift.net/ccx/issues/4781142) | 31 |
 | [CCXDEV-16899](https://redhat.atlassian.net/browse/CCXDEV-16899) | [Link](https://glitchtip.devshift.net/ccx/issues/4772158) | N/A |
 | [CCXDEV-16891](https://redhat.atlassian.net/browse/CCXDEV-16891) | [Link](https://glitchtip.devshift.net/ccx/issues/4769693) | N/A |
 | [CCXDEV-16888](https://redhat.atlassian.net/browse/CCXDEV-16888) | [Link](https://glitchtip.devshift.net/ccx/issues/4768590) | N/A |
 | [CCXDEV-16881](https://redhat.atlassian.net/browse/CCXDEV-16881) | [Link](https://glitchtip.devshift.net/ccx/issues/4734959) | N/A |
-| [CCXDEV-16870](https://redhat.atlassian.net/browse/CCXDEV-16870) | [Link](https://glitchtip.devshift.net/ccx/issues/4730833) | 11 |
+| [CCXDEV-16870](https://redhat.atlassian.net/browse/CCXDEV-16870) | [Link](https://glitchtip.devshift.net/ccx/issues/4730833) | 12 |
 | [CCXDEV-16869](https://redhat.atlassian.net/browse/CCXDEV-16869) | [Link](https://glitchtip.devshift.net/ccx/issues/4730620) | N/A |
 | [CCXDEV-16868](https://redhat.atlassian.net/browse/CCXDEV-16868) | [Link](https://glitchtip.devshift.net/ccx/issues/4730621) | N/A |
 | [CCXDEV-16865](https://redhat.atlassian.net/browse/CCXDEV-16865) | [Link](https://glitchtip.devshift.net/ccx/issues/4729745) | N/A |
 | [CCXDEV-16864](https://redhat.atlassian.net/browse/CCXDEV-16864) | [Link](https://glitchtip.devshift.net/ccx/issues/4729727) | N/A |
 | [CCXDEV-16857](https://redhat.atlassian.net/browse/CCXDEV-16857) | [Link](https://glitchtip.devshift.net/ccx/issues/4582018) | N/A |
-| [CCXDEV-16855](https://redhat.atlassian.net/browse/CCXDEV-16855) | [Link](https://glitchtip.devshift.net/ccx/issues/4696802) | 35 |
-| [CCXDEV-16848](https://redhat.atlassian.net/browse/CCXDEV-16848) | [Link](https://glitchtip.devshift.net/ccx/issues/4693164) | 21 |
-| [CCXDEV-16847](https://redhat.atlassian.net/browse/CCXDEV-16847) | [Link](https://glitchtip.devshift.net/ccx/issues/4693160) | 21 |
+| [CCXDEV-16855](https://redhat.atlassian.net/browse/CCXDEV-16855) | [Link](https://glitchtip.devshift.net/ccx/issues/4696802) | 36 |
+| [CCXDEV-16848](https://redhat.atlassian.net/browse/CCXDEV-16848) | [Link](https://glitchtip.devshift.net/ccx/issues/4693164) | 22 |
+| [CCXDEV-16847](https://redhat.atlassian.net/browse/CCXDEV-16847) | [Link](https://glitchtip.devshift.net/ccx/issues/4693160) | 22 |
 | [CCXDEV-16821](https://redhat.atlassian.net/browse/CCXDEV-16821) | [Link](https://glitchtip.devshift.net/ccx/issues/4675823) | N/A |
 | [CCXDEV-16820](https://redhat.atlassian.net/browse/CCXDEV-16820) | [Link](https://glitchtip.devshift.net/ccx/issues/4675826) | N/A |
 | [CCXDEV-16811](https://redhat.atlassian.net/browse/CCXDEV-16811) | [Link](https://glitchtip.devshift.net/ccx/issues/4649219) | N/A |
@@ -92,7 +92,7 @@
 | [CCXDEV-16772](https://redhat.atlassian.net/browse/CCXDEV-16772) | [Link](https://glitchtip.devshift.net/ccx/issues/4578658) | N/A |
 | [CCXDEV-16756](https://redhat.atlassian.net/browse/CCXDEV-16756) | [Link](https://glitchtip.devshift.net/ccx/issues/4479936) | N/A |
 | [CCXDEV-16753](https://redhat.atlassian.net/browse/CCXDEV-16753) | [Link](https://glitchtip.devshift.net/ccx/issues/4604390) | N/A |
-| [CCXDEV-16742](https://redhat.atlassian.net/browse/CCXDEV-16742) | [Link](https://glitchtip.devshift.net/ccx/issues/4462503) | 16 |
+| [CCXDEV-16742](https://redhat.atlassian.net/browse/CCXDEV-16742) | [Link](https://glitchtip.devshift.net/ccx/issues/4462503) | 17 |
 | [CCXDEV-16735](https://redhat.atlassian.net/browse/CCXDEV-16735) | [Link](https://glitchtip.devshift.net/ccx/issues/4572840) | N/A |
 | [CCXDEV-16734](https://redhat.atlassian.net/browse/CCXDEV-16734) | [Link](https://glitchtip.devshift.net/ccx/issues/4572839) | N/A |
 | [CCXDEV-16718](https://redhat.atlassian.net/browse/CCXDEV-16718) | [Link](https://glitchtip.devshift.net/ccx/issues/4506737) | N/A |
@@ -105,19 +105,19 @@
 | [CCXDEV-16703](https://redhat.atlassian.net/browse/CCXDEV-16703) | [Link](https://glitchtip.devshift.net/ccx/issues/4509970) | N/A |
 | [CCXDEV-16702](https://redhat.atlassian.net/browse/CCXDEV-16702) | [Link](https://glitchtip.devshift.net/ccx/issues/4580828) | N/A |
 | [CCXDEV-16694](https://redhat.atlassian.net/browse/CCXDEV-16694) | [Link](https://glitchtip.devshift.net/ccx/issues/4582128) | N/A |
-| [CCXDEV-16102](https://redhat.atlassian.net/browse/CCXDEV-16102) | [Link](https://glitchtip.devshift.net/ccx/issues/4235167) | 29 |
-| [CCXDEV-16101](https://redhat.atlassian.net/browse/CCXDEV-16101) | [Link](https://glitchtip.devshift.net/ccx/issues/4235165) | 29 |
+| [CCXDEV-16102](https://redhat.atlassian.net/browse/CCXDEV-16102) | [Link](https://glitchtip.devshift.net/ccx/issues/4235167) | 30 |
+| [CCXDEV-16101](https://redhat.atlassian.net/browse/CCXDEV-16101) | [Link](https://glitchtip.devshift.net/ccx/issues/4235165) | 30 |
 | [CCXDEV-16039](https://redhat.atlassian.net/browse/CCXDEV-16039) | [Link](https://glitchtip.devshift.net/ccx/issues/4129705) | N/A |
 | [CCXDEV-16038](https://redhat.atlassian.net/browse/CCXDEV-16038) | [Link](https://glitchtip.devshift.net/ccx/issues/4129707) | N/A |
 | [CCXDEV-16035](https://redhat.atlassian.net/browse/CCXDEV-16035) | [Link](https://glitchtip.devshift.net/ccx/issues/4129672) | N/A |
 | [CCXDEV-16034](https://redhat.atlassian.net/browse/CCXDEV-16034) | [Link](https://glitchtip.devshift.net/ccx/issues/4129667) | N/A |
 | [CCXDEV-16033](https://redhat.atlassian.net/browse/CCXDEV-16033) | [Link](https://glitchtip.devshift.net/ccx/issues/4129669) | N/A |
-| [CCXDEV-15962](https://redhat.atlassian.net/browse/CCXDEV-15962) | [Link](https://glitchtip.devshift.net/ccx/issues/4096296) | 9 |
+| [CCXDEV-15962](https://redhat.atlassian.net/browse/CCXDEV-15962) | [Link](https://glitchtip.devshift.net/ccx/issues/4096296) | 10 |
 | [CCXDEV-15918](https://redhat.atlassian.net/browse/CCXDEV-15918) | [Link](https://glitchtip.devshift.net/ccx/issues/4081088) | N/A |
-| [CCXDEV-15917](https://redhat.atlassian.net/browse/CCXDEV-15917) | [Link](https://glitchtip.devshift.net/ccx/issues/4081087) | 30 |
-| [CCXDEV-15792](https://redhat.atlassian.net/browse/CCXDEV-15792) | [Link](https://glitchtip.devshift.net/ccx/issues/4040400) | 20 |
-| [CCXDEV-15740](https://redhat.atlassian.net/browse/CCXDEV-15740) | [Link](https://glitchtip.devshift.net/ccx/issues/4017718) | 11 |
-| [CCXDEV-15738](https://redhat.atlassian.net/browse/CCXDEV-15738) | [Link](https://glitchtip.devshift.net/ccx/issues/4017706) | 11 |
+| [CCXDEV-15917](https://redhat.atlassian.net/browse/CCXDEV-15917) | [Link](https://glitchtip.devshift.net/ccx/issues/4081087) | 31 |
+| [CCXDEV-15792](https://redhat.atlassian.net/browse/CCXDEV-15792) | [Link](https://glitchtip.devshift.net/ccx/issues/4040400) | 21 |
+| [CCXDEV-15740](https://redhat.atlassian.net/browse/CCXDEV-15740) | [Link](https://glitchtip.devshift.net/ccx/issues/4017718) | 12 |
+| [CCXDEV-15738](https://redhat.atlassian.net/browse/CCXDEV-15738) | [Link](https://glitchtip.devshift.net/ccx/issues/4017706) | 12 |
 | [CCXDEV-15647](https://redhat.atlassian.net/browse/CCXDEV-15647) | [Link](https://glitchtip.devshift.net/ccx/issues/3978984) | N/A |
 | [CCXDEV-15406](https://redhat.atlassian.net/browse/CCXDEV-15406) | [Link](https://glitchtip.devshift.net/ccx/issues/3852210) | N/A |
 
@@ -131,11 +131,11 @@
 | [Link](https://glitchtip.devshift.net/ccx/issues/834719) | 0 |
 | [Link](https://glitchtip.devshift.net/ccx/issues/3781153) | 0 |
 | [Link](https://glitchtip.devshift.net/ccx/issues/834727) | 0 |
-| [Link](https://glitchtip.devshift.net/ccx/issues/4319956) | 2 |
-| [Link](https://glitchtip.devshift.net/ccx/issues/3805165) | 3 |
-| [Link](https://glitchtip.devshift.net/ccx/issues/4127668) | 3 |
-| [Link](https://glitchtip.devshift.net/ccx/issues/4293672) | 3 |
-| [Link](https://glitchtip.devshift.net/ccx/issues/4959747) | 3 |
-| [Link](https://glitchtip.devshift.net/ccx/issues/835478) | 5 |
-| [Link](https://glitchtip.devshift.net/ccx/issues/4839684) | 5 |
-| [Link](https://glitchtip.devshift.net/ccx/issues/4768423) | 5 |
+| [Link](https://glitchtip.devshift.net/ccx/issues/4319956) | 3 |
+| [Link](https://glitchtip.devshift.net/ccx/issues/3805165) | 4 |
+| [Link](https://glitchtip.devshift.net/ccx/issues/4127668) | 4 |
+| [Link](https://glitchtip.devshift.net/ccx/issues/4293672) | 4 |
+| [Link](https://glitchtip.devshift.net/ccx/issues/4959747) | 4 |
+| [Link](https://glitchtip.devshift.net/ccx/issues/835478) | 6 |
+| [Link](https://glitchtip.devshift.net/ccx/issues/4839684) | 6 |
+| [Link](https://glitchtip.devshift.net/ccx/issues/4768423) | 6 |
