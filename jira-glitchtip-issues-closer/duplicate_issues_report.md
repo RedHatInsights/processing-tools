@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-06 04:13:00
+**Generated:** 2026-12-07 04:15:20
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -13,16 +13,16 @@
 | Metric | Value |
 |--------|-------|
 | Projects with duplicates | 9 |
-| Total duplicate groups | 22 |
-| Total issues in groups | 68 |
+| Total duplicate groups | 21 |
+| Total issues in groups | 63 |
 | Total events affected | 0 |
 
 ---
 
 ## Table of Contents
 
-- [ccx-notification-service](#ccx-notification-service) - 3 groups, 9 issues
-- [ccx-notification-writer](#ccx-notification-writer) - 2 groups, 5 issues
+- [ccx-notification-service](#ccx-notification-service) - 3 groups, 6 issues
+- [ccx-notification-writer](#ccx-notification-writer) - 1 groups, 3 issues
 - [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 3 groups, 8 issues
 - [dvo-writer](#dvo-writer) - 3 groups, 9 issues
 - [insights-results-aggregator](#insights-results-aggregator) - 2 groups, 12 issues
@@ -36,20 +36,17 @@
 ## ccx-notification-service
 
 **Duplicate Groups:** 3
-**Issues in Groups:** 9
+**Issues in Groups:** 6
 **Total Events:** 0
 
-### 🟢 LOW: Error: dial tcp ...: connect: connection refused
+### 🟢 LOW: Error: dial tcp ...: connect: connection timed out
 
-**Issues:** 5 | **Total Events:** 0
+**Issues:** 2 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
 | #4408130 | 2,222 | Error: read tcp 10.131.1.230:47006->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4408130) |
 | #4852265 | 132 | Error: dial tcp 10.0.216.215:5432: connect: connection ti... | [View](https://glitchtip.devshift.net/ccx/issues/4852265) |
-| #4852264 | 1,141 | Error: read tcp 10.129.5.216:41030->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4852264) |
-| #4854273 | 1,130 | Error: dial tcp 10.0.216.215:5432: connect: connection re... | [View](https://glitchtip.devshift.net/ccx/issues/4854273) |
-| #4854274 | 1,125 | Error: dial tcp 10.0.216.215:5432: connect: connection re... | [View](https://glitchtip.devshift.net/ccx/issues/4854274) |
 
 **Recommendation:** Consider merging into [#4408130](https://glitchtip.devshift.net/ccx/issues/4408130) (highest event count)
 
@@ -83,22 +80,9 @@
 
 ## ccx-notification-writer
 
-**Duplicate Groups:** 2
-**Issues in Groups:** 5
+**Duplicate Groups:** 1
+**Issues in Groups:** 3
 **Total Events:** 0
-
-### 🟢 LOW: Error: dial tcp ...: connect: connection refused
-
-**Issues:** 2 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #4017706 | 36 | Error: dial tcp 10.0.184.48:9096: connect: connection ref... | [View](https://glitchtip.devshift.net/ccx/issues/4017706) |
-| #4852266 | 23 | Error: read tcp 10.129.1.192:42670->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4852266) |
-
-**Recommendation:** Consider merging into [#4017706](https://glitchtip.devshift.net/ccx/issues/4017706) (highest event count)
-
----
 
 ### 🟢 LOW: kafka: error while consuming ccx.ocp.results/0: EOF
 
