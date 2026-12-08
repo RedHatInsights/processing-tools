@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-07 04:15:20
+**Generated:** 2026-12-08 04:13:05
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -14,7 +14,7 @@
 |--------|-------|
 | Projects with duplicates | 9 |
 | Total duplicate groups | 21 |
-| Total issues in groups | 63 |
+| Total issues in groups | 64 |
 | Total events affected | 0 |
 
 ---
@@ -29,7 +29,7 @@
 - [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 11 issues
 - [parquet-factory](#parquet-factory) - 2 groups, 4 issues
 - [rules-processing](#rules-processing) - 1 groups, 3 issues
-- [valkey-writer](#valkey-writer) - 3 groups, 7 issues
+- [valkey-writer](#valkey-writer) - 3 groups, 8 issues
 
 ---
 
@@ -45,7 +45,7 @@
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
-| #4408130 | 2,222 | Error: read tcp 10.131.1.230:47006->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4408130) |
+| #4408130 | 2,229 | Error: read tcp 10.131.1.230:47006->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4408130) |
 | #4852265 | 132 | Error: dial tcp 10.0.216.215:5432: connect: connection ti... | [View](https://glitchtip.devshift.net/ccx/issues/4852265) |
 
 **Recommendation:** Consider merging into [#4408130](https://glitchtip.devshift.net/ccx/issues/4408130) (highest event count)
@@ -90,9 +90,9 @@
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
-| #5006572 | 1 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/5006572) |
+| #5006572 | 5 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/5006572) |
+| #4881799 | 4 | kafka: error while consuming ccx.ocp.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/4881799) |
 | #4794006 | 9 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4794006) |
-| #4881799 | 2 | kafka: error while consuming ccx.ocp.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/4881799) |
 
 **Recommendation:** Consider merging into [#5006572](https://glitchtip.devshift.net/ccx/issues/5006572) (highest event count)
 
@@ -184,16 +184,16 @@
 
 ---
 
-### 🟢 LOW: Error: dial tcp ...: connect: connection refused
+### 🟢 LOW: kafka: error while consuming ccx.dvo.results/0: EOF
 
 **Issues:** 2 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
-| #4730833 | 7 | Error: dial tcp 10.0.184.48:9096: connect: connection ref... | [View](https://glitchtip.devshift.net/ccx/issues/4730833) |
+| #5073342 | 2 | kafka: error while consuming ccx.dvo.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/5073342) |
 | #4937434 | 6 | kafka: error while consuming ccx.dvo.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4937434) |
 
-**Recommendation:** Consider merging into [#4730833](https://glitchtip.devshift.net/ccx/issues/4730833) (highest event count)
+**Recommendation:** Consider merging into [#5073342](https://glitchtip.devshift.net/ccx/issues/5073342) (highest event count)
 
 ---
 
@@ -243,20 +243,34 @@
 **Issues in Groups:** 11
 **Total Events:** 0
 
+### 🟢 LOW: kafka: error while consuming ccx.ocp.results/0: EOF
+
+**Issues:** 3 | **Total Events:** 0
+
+| Issue ID | Events | Title | Link |
+|----------|--------|-------|------|
+| #5006573 | 5 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/5006573) |
+| #4938005 | 3 | kafka: error while consuming ccx.ocp.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/4938005) |
+| #4794125 | 10 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4794125) |
+
+**Recommendation:** Consider merging into [#5006573](https://glitchtip.devshift.net/ccx/issues/5006573) (highest event count)
+
+---
+
 ### 🟢 LOW: Error: sql: database is closed
 
 **Issues:** 6 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
-| #4127668 | 1,670 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4127668) |
-| #4293672 | 1,549 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4293672) |
+| #4293672 | 1,555 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4293672) |
+| #4839684 | 74 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4839684) |
+| #4127668 | 1,675 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4127668) |
 | #4959747 | 2 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4959747) |
-| #4839684 | 68 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4839684) |
 | #4768423 | 8 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4768423) |
 | #4866428 | 2 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4866428) |
 
-**Recommendation:** Consider merging into [#4127668](https://glitchtip.devshift.net/ccx/issues/4127668) (highest event count)
+**Recommendation:** Consider merging into [#4293672](https://glitchtip.devshift.net/ccx/issues/4293672) (highest event count)
 
 ---
 
@@ -270,20 +284,6 @@
 | #4793110 | 26 | Error: kafka server: Tried to send a message to a replica... | [View](https://glitchtip.devshift.net/ccx/issues/4793110) |
 
 **Recommendation:** Consider merging into [#4793116](https://glitchtip.devshift.net/ccx/issues/4793116) (highest event count)
-
----
-
-### 🟢 LOW: kafka: error while consuming ccx.ocp.results/0: EOF
-
-**Issues:** 3 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #5006573 | 1 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/5006573) |
-| #4938005 | 1 | kafka: error while consuming ccx.ocp.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/4938005) |
-| #4794125 | 10 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4794125) |
-
-**Recommendation:** Consider merging into [#5006573](https://glitchtip.devshift.net/ccx/issues/5006573) (highest event count)
 
 ---
 
@@ -342,7 +342,7 @@
 ## valkey-writer
 
 **Duplicate Groups:** 3
-**Issues in Groups:** 7
+**Issues in Groups:** 8
 **Total Events:** 0
 
 ### 🟢 LOW: Error: i/o timeout
@@ -372,13 +372,14 @@
 
 ---
 
-### 🟢 LOW: kafka: error while consuming ccx.ocp.results/0: dial tcp ...: connect: connection ref…
+### 🟢 LOW: kafka: error while consuming ccx.ocp.results/0: EOF
 
-**Issues:** 2 | **Total Events:** 0
+**Issues:** 3 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
-| #4881803 | 2 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4881803) |
+| #4881803 | 7 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4881803) |
+| #5073230 | 2 | kafka: error while consuming ccx.ocp.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/5073230) |
 | #4793697 | 2 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4793697) |
 
 **Recommendation:** Consider merging into [#4881803](https://glitchtip.devshift.net/ccx/issues/4881803) (highest event count)
