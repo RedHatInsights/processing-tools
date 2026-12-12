@@ -1,11 +1,9 @@
 repo,pr_id,title,date_created,url,author,ci_status,draft_status
+ocp-advisor-frontend,1258,chore(deps): update dependency @babel/plugin-transform-runtime to v7.29.18,2026-12-12T02:09:47Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1258,app/red-hat-konflux,ok,ready
+insights-results-aggregator,2821,chore(deps): update go dependencies,2026-12-12T01:33:51Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2821,app/red-hat-konflux,failed,ready
+ccx-notification-service,1305,revert the empty value fallback in the cron job commands,2026-12-11T20:58:47Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1305,Bee-lee,ok,ready
+insights-results-smart-proxy,1900,Fix report lookups for dashed request IDs,2026-12-11T14:21:15Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1900,Jakub007d,failed,ready
 insights-results-smart-proxy,1899,Update module golang.org/x/net to v0.64.0 [SECURITY],2026-12-11T02:30:03Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1899,app/red-hat-konflux,failed,ready
-ocp-advisor-frontend,1257,fix(deps): update npm minor and patch dependencies,2026-12-11T02:14:19Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1257,app/red-hat-konflux,ok,ready
-ocp-advisor-frontend,1256,chore(deps): update build-tools digest to 86a442c,2026-12-11T02:13:47Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1256,app/red-hat-konflux,ok,ready
-insights-results-aggregator,2819,chore(deps): update go dependencies,2026-12-11T01:18:20Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2819,app/red-hat-konflux,failed,ready
-insights-results-aggregator,2818,chore(deps): update module golang.org/x/net to v0.64.0 [security],2026-12-11T01:17:58Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2818,app/red-hat-konflux,failed,ready
-ccx-notification-service,1303,[CCXDEV-17172] Enforce the disabled rules only for a test organization,2026-12-10T09:12:11Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1303,Bee-lee,ok,ready
-insights-results-aggregator-cleaner,1182,chore(deps): update go dependencies,2026-12-10T01:41:09Z,https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1182,app/red-hat-konflux,ok,ready
 insights-results-smart-proxy,1898,Update Ruby dependencies,2026-12-05T04:42:20Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1898,app/red-hat-konflux,failed,ready
 ocp-advisor-frontend,1255,chore(deps): lock file maintenance,2026-12-05T01:54:05Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1255,app/red-hat-konflux,ok,ready
 insights-results-smart-proxy,1897,Update Pre-commit hooks,2026-12-05T01:41:38Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1897,app/red-hat-konflux,failed,ready
