@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-12 04:14:54
+**Generated:** 2026-12-13 04:15:26
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -14,7 +14,7 @@
 |--------|-------|
 | Projects with duplicates | 10 |
 | Total duplicate groups | 22 |
-| Total issues in groups | 101 |
+| Total issues in groups | 99 |
 | Total events affected | 0 |
 
 ---
@@ -24,7 +24,7 @@
 - [ccx-notification-service](#ccx-notification-service) - 3 groups, 6 issues
 - [ccx-notification-writer](#ccx-notification-writer) - 1 groups, 3 issues
 - [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 3 groups, 8 issues
-- [dvo-writer](#dvo-writer) - 3 groups, 10 issues
+- [dvo-writer](#dvo-writer) - 3 groups, 8 issues
 - [insights-results-aggregator](#insights-results-aggregator) - 2 groups, 12 issues
 - [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 11 issues
 - [parquet-factory](#parquet-factory) - 2 groups, 4 issues
@@ -153,7 +153,7 @@
 ## dvo-writer
 
 **Duplicate Groups:** 3
-**Issues in Groups:** 10
+**Issues in Groups:** 8
 **Total Events:** 0
 
 ### 🟢 LOW: Error: kafka server: Tried to send a message to a replica that is not the leader for some partition…
@@ -171,15 +171,13 @@
 
 ### 🟢 LOW: Error: sql: database is closed
 
-**Issues:** 5 | **Total Events:** 0
+**Issues:** 3 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
 | #4965657 | 9 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4965657) |
 | #4976627 | 2 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4976627) |
 | #4965656 | 8 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4965656) |
-| #4887263 | 1 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4887263) |
-| #4887264 | 1 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4887264) |
 
 **Recommendation:** Consider merging into [#4965657](https://glitchtip.devshift.net/ccx/issues/4965657) (highest event count)
 
