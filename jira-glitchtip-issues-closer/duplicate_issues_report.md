@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-13 04:15:26
+**Generated:** 2026-12-14 04:17:26
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -13,8 +13,8 @@
 | Metric | Value |
 |--------|-------|
 | Projects with duplicates | 10 |
-| Total duplicate groups | 22 |
-| Total issues in groups | 99 |
+| Total duplicate groups | 21 |
+| Total issues in groups | 97 |
 | Total events affected | 0 |
 
 ---
@@ -27,7 +27,7 @@
 - [dvo-writer](#dvo-writer) - 3 groups, 8 issues
 - [insights-results-aggregator](#insights-results-aggregator) - 2 groups, 12 issues
 - [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 11 issues
-- [parquet-factory](#parquet-factory) - 2 groups, 4 issues
+- [parquet-factory](#parquet-factory) - 1 groups, 2 issues
 - [rules-processing](#rules-processing) - 1 groups, 4 issues
 - [rules-uploader](#rules-uploader) - 1 groups, 33 issues
 - [valkey-writer](#valkey-writer) - 3 groups, 10 issues
@@ -46,7 +46,7 @@
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
-| #4408130 | 2,563 | Error: read tcp 10.131.1.230:47006->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4408130) |
+| #4408130 | 2,573 | Error: read tcp 10.131.1.230:47006->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4408130) |
 | #4852265 | 132 | Error: dial tcp 10.0.216.215:5432: connect: connection ti... | [View](https://glitchtip.devshift.net/ccx/issues/4852265) |
 
 **Recommendation:** Consider merging into [#4408130](https://glitchtip.devshift.net/ccx/issues/4408130) (highest event count)
@@ -289,8 +289,8 @@
 
 ## parquet-factory
 
-**Duplicate Groups:** 2
-**Issues in Groups:** 4
+**Duplicate Groups:** 1
+**Issues in Groups:** 2
 **Total Events:** 0
 
 ### 🟢 LOW: Error: kafka server: Request was for a consumer group that is not coordinated by this broker
@@ -303,19 +303,6 @@
 | #4939113 | 20 | Error: kafka server: Request was for a consumer group tha... | [View](https://glitchtip.devshift.net/ccx/issues/4939113) |
 
 **Recommendation:** Consider merging into [#4939109](https://glitchtip.devshift.net/ccx/issues/4939109) (highest event count)
-
----
-
-### 🟢 LOW: Error: unexpected status code 503 while pushing to https://pushgateway.app-sre.devshift.net/metrics…
-
-**Issues:** 2 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #4781142 | 3 | Error: unexpected status code 503 while pushing to https:... | [View](https://glitchtip.devshift.net/ccx/issues/4781142) |
-| #4081087 | 190 | Error: unexpected status code 503 while pushing to https:... | [View](https://glitchtip.devshift.net/ccx/issues/4081087) |
-
-**Recommendation:** Consider merging into [#4781142](https://glitchtip.devshift.net/ccx/issues/4781142) (highest event count)
 
 ---
 
