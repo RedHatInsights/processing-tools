@@ -1,9 +1,12 @@
 repo,pr_id,title,date_created,url,author,ci_status,draft_status
-insights-results-aggregator-cleaner,1190,chore(deps): update go dependencies,2026-12-13T01:13:23Z,https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1190,app/red-hat-konflux,failed,ready
-ccx-notification-writer,1028,chore(deps): update pre-commit hook golangci/golangci-lint to v2.16.0,2026-12-13T01:13:12Z,https://github.com/RedHatInsights/ccx-notification-writer/pull/1028,app/red-hat-konflux,failed,ready
-insights-operator-gathering-conditions-service,1131,chore(deps): update pre-commit hook golangci/golangci-lint to v2.16.0,2026-12-13T01:08:46Z,https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1131,app/red-hat-konflux,ok,ready
-insights-operator-gathering-conditions-service,1130,chore(deps): update go dependencies,2026-12-13T01:08:39Z,https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1130,app/red-hat-konflux,ok,ready
-ocp-advisor-frontend,1258,chore(deps): update npm minor and patch dependencies,2026-12-12T02:09:47Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1258,app/red-hat-konflux,ok,ready
+insights-results-aggregator-exporter,1071,chore(deps): update pre-commit hooks,2026-12-14T00:47:12Z,https://github.com/RedHatInsights/insights-results-aggregator-exporter/pull/1071,app/red-hat-konflux,ok,ready
+insights-results-aggregator-exporter,1070,chore(deps): update go dependencies,2026-12-14T00:47:02Z,https://github.com/RedHatInsights/insights-results-aggregator-exporter/pull/1070,app/red-hat-konflux,ok,ready
+insights-results-aggregator,2828,chore(deps): update pre-commit hooks,2026-12-14T00:46:49Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2828,app/red-hat-konflux,ok,ready
+insights-results-aggregator-cleaner,1193,chore(deps): update pre-commit hooks,2026-12-14T00:46:47Z,https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1193,app/red-hat-konflux,ok,ready
+insights-content-template-renderer,761,Update Pre-commit hooks,2026-12-13T04:38:24Z,https://github.com/RedHatInsights/insights-content-template-renderer/pull/761,app/red-hat-konflux,ok,ready
+insights-content-template-renderer,760,Update Python dependencies,2026-12-13T04:38:16Z,https://github.com/RedHatInsights/insights-content-template-renderer/pull/760,app/red-hat-konflux,failed,ready
+insights-operator-gathering-conditions-service,1131,chore(deps): update pre-commit hooks,2026-12-13T01:08:46Z,https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1131,app/red-hat-konflux,failed,ready
+ocp-advisor-frontend,1258,fix(deps): update npm minor and patch dependencies,2026-12-12T02:09:47Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1258,app/red-hat-konflux,ok,ready
 ccx-notification-service,1305,revert the empty value fallback in the cron job commands,2026-12-11T20:58:47Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1305,Bee-lee,ok,ready
 insights-results-smart-proxy,1900,Fix report lookups for dashed request IDs,2026-12-11T14:21:15Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1900,Jakub007d,failed,ready
 insights-results-smart-proxy,1899,Update module golang.org/x/net to v0.64.0 [SECURITY],2026-12-11T02:30:03Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1899,app/red-hat-konflux,failed,ready
