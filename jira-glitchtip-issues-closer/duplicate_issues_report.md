@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-14 04:17:26
+**Generated:** 2026-12-15 04:16:16
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -13,8 +13,8 @@
 | Metric | Value |
 |--------|-------|
 | Projects with duplicates | 10 |
-| Total duplicate groups | 21 |
-| Total issues in groups | 97 |
+| Total duplicate groups | 20 |
+| Total issues in groups | 94 |
 | Total events affected | 0 |
 
 ---
@@ -23,12 +23,12 @@
 
 - [ccx-notification-service](#ccx-notification-service) - 3 groups, 6 issues
 - [ccx-notification-writer](#ccx-notification-writer) - 1 groups, 3 issues
-- [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 3 groups, 8 issues
+- [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 2 groups, 6 issues
 - [dvo-writer](#dvo-writer) - 3 groups, 8 issues
 - [insights-results-aggregator](#insights-results-aggregator) - 2 groups, 12 issues
 - [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 11 issues
 - [parquet-factory](#parquet-factory) - 1 groups, 2 issues
-- [rules-processing](#rules-processing) - 1 groups, 4 issues
+- [rules-processing](#rules-processing) - 1 groups, 3 issues
 - [rules-uploader](#rules-uploader) - 1 groups, 33 issues
 - [valkey-writer](#valkey-writer) - 3 groups, 10 issues
 
@@ -101,8 +101,8 @@
 
 ## ccx-upgrades-data-eng
 
-**Duplicate Groups:** 3
-**Issues in Groups:** 8
+**Duplicate Groups:** 2
+**Issues in Groups:** 6
 **Total Events:** 0
 
 ### 🟢 LOW: Unable to update SSO token: Error refreshing the token: (unauthorized_client) Invalid client or Inv…
@@ -121,19 +121,6 @@
 (... | [View](https://glitchtip.devshift.net/ccx/issues/4989224) |
 
 **Recommendation:** Consider merging into [#4989244](https://glitchtip.devshift.net/ccx/issues/4989244) (highest event count)
-
----
-
-### 🟢 LOW: TokenError: Error refreshing the token:
-
-**Issues:** 2 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #4462503 | 30 | TokenError: Error refreshing the token: | [View](https://glitchtip.devshift.net/ccx/issues/4462503) |
-| #4904816 | 1 | TokenError: Error refreshing the token: | [View](https://glitchtip.devshift.net/ccx/issues/4904816) |
-
-**Recommendation:** Consider merging into [#4462503](https://glitchtip.devshift.net/ccx/issues/4462503) (highest event count)
 
 ---
 
@@ -309,21 +296,20 @@
 ## rules-processing
 
 **Duplicate Groups:** 1
-**Issues in Groups:** 4
+**Issues in Groups:** 3
 **Total Events:** 0
 
 ### 🟢 LOW: Rule response make_fail(OPERATOR_ISSUE) exceeds the size limit of ... characters.
 
-**Issues:** 4 | **Total Events:** 0
+**Issues:** 3 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
+| #4847319 | 12 | Rule response make_fail(OPERATOR_ISSUE) exceeds the size ... | [View](https://glitchtip.devshift.net/ccx/issues/4847319) |
 | #5089300 | 1 | Rule response make_info(CLUSTER_STATUS_OVERVIEW_PODS) exc... | [View](https://glitchtip.devshift.net/ccx/issues/5089300) |
-| #4847319 | 11 | Rule response make_fail(OPERATOR_ISSUE) exceeds the size ... | [View](https://glitchtip.devshift.net/ccx/issues/4847319) |
 | #4927785 | 1 | Rule response make_fail(MACHINE_POOL_NOT_OK) exceeds the ... | [View](https://glitchtip.devshift.net/ccx/issues/4927785) |
-| #4615774 | 6 | Rule response make_fail(CERTIFICATES_EXPIRING_SOON) excee... | [View](https://glitchtip.devshift.net/ccx/issues/4615774) |
 
-**Recommendation:** Consider merging into [#5089300](https://glitchtip.devshift.net/ccx/issues/5089300) (highest event count)
+**Recommendation:** Consider merging into [#4847319](https://glitchtip.devshift.net/ccx/issues/4847319) (highest event count)
 
 ---
 
