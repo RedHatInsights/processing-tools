@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-15 04:16:16
+**Generated:** 2026-12-16 04:11:58
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -13,8 +13,8 @@
 | Metric | Value |
 |--------|-------|
 | Projects with duplicates | 10 |
-| Total duplicate groups | 20 |
-| Total issues in groups | 94 |
+| Total duplicate groups | 21 |
+| Total issues in groups | 96 |
 | Total events affected | 0 |
 
 ---
@@ -27,7 +27,7 @@
 - [dvo-writer](#dvo-writer) - 3 groups, 8 issues
 - [insights-results-aggregator](#insights-results-aggregator) - 2 groups, 12 issues
 - [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 11 issues
-- [parquet-factory](#parquet-factory) - 1 groups, 2 issues
+- [parquet-factory](#parquet-factory) - 2 groups, 4 issues
 - [rules-processing](#rules-processing) - 1 groups, 3 issues
 - [rules-uploader](#rules-uploader) - 1 groups, 33 issues
 - [valkey-writer](#valkey-writer) - 3 groups, 10 issues
@@ -276,9 +276,22 @@
 
 ## parquet-factory
 
-**Duplicate Groups:** 1
-**Issues in Groups:** 2
+**Duplicate Groups:** 2
+**Issues in Groups:** 4
 **Total Events:** 0
+
+### 🟢 LOW: Error: unexpected status code 503 while pushing to https://pushgateway.app-sre.devshift.net/metrics…
+
+**Issues:** 2 | **Total Events:** 0
+
+| Issue ID | Events | Title | Link |
+|----------|--------|-------|------|
+| #5106236 | 1 | Error: unexpected status code 503 while pushing to https:... | [View](https://glitchtip.devshift.net/ccx/issues/5106236) |
+| #5106235 | 1 | Error: unexpected status code 503 while pushing to https:... | [View](https://glitchtip.devshift.net/ccx/issues/5106235) |
+
+**Recommendation:** Consider merging into [#5106236](https://glitchtip.devshift.net/ccx/issues/5106236) (highest event count)
+
+---
 
 ### 🟢 LOW: Error: kafka server: Request was for a consumer group that is not coordinated by this broker
 
