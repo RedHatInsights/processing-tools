@@ -1,8 +1,6 @@
 repo,pr_id,title,date_created,url,author,ci_status,draft_status
-insights-results-aggregator-mock,1021,Update pre-commit hook renovatebot/pre-commit-hooks to v45.39.1,2026-12-20T00:39:07Z,https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/1021,app/red-hat-konflux,ok,ready
 insights-operator-gathering-conditions-service,1140,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.38.0,2026-12-19T01:58:47Z,https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1140,app/red-hat-konflux,ok,ready
 insights-operator-gathering-conditions-service,1139,chore(deps): update go dependencies,2026-12-19T01:58:40Z,https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1139,app/red-hat-konflux,ok,ready
-ccx-notification-writer,1033,chore(deps): update go dependencies,2026-12-19T01:42:52Z,https://github.com/RedHatInsights/ccx-notification-writer/pull/1033,app/red-hat-konflux,failed,ready
 ccx-notification-writer,1032,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T12:01:32Z,https://github.com/RedHatInsights/ccx-notification-writer/pull/1032,juandspy,ok,draft
 ccx-notification-service,1307,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T12:01:26Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1307,juandspy,failed,draft
 content-service,1118,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T12:00:03Z,https://github.com/RedHatInsights/content-service/pull/1118,juandspy,ok,draft
@@ -14,7 +12,6 @@ insights-results-aggregator,2830,[CCXDEV-15307] Serve config via ClowdApp Config
 insights-operator-utils,1380,fix(deps): update go dependencies,2026-12-18T04:57:37Z,https://github.com/RedHatInsights/insights-operator-utils/pull/1380,app/red-hat-konflux,ok,ready
 insights-results-aggregator-cleaner,1196,chore(deps): update go dependencies,2026-12-18T04:55:38Z,https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1196,app/red-hat-konflux,ok,ready
 ocp-advisor-frontend,1261,fix(deps): update npm minor and patch dependencies,2026-12-18T01:58:54Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1261,app/red-hat-konflux,ok,ready
-insights-operator-utils,1377,chore(deps): update pre-commit hooks,2026-12-14T04:30:13Z,https://github.com/RedHatInsights/insights-operator-utils/pull/1377,app/red-hat-konflux,ok,ready
 insights-results-smart-proxy,1899,Update module golang.org/x/net to v0.64.0 [SECURITY],2026-12-11T02:30:03Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1899,app/red-hat-konflux,failed,ready
 insights-results-smart-proxy,1898,Update Ruby dependencies,2026-12-05T04:42:20Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1898,app/red-hat-konflux,failed,ready
 ocp-advisor-frontend,1255,chore(deps): lock file maintenance,2026-12-05T01:54:05Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1255,app/red-hat-konflux,ok,ready
