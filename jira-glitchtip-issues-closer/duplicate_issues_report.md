@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-21 04:13:28
+**Generated:** 2026-12-22 04:12:06
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -14,7 +14,7 @@
 |--------|-------|
 | Projects with duplicates | 10 |
 | Total duplicate groups | 21 |
-| Total issues in groups | 95 |
+| Total issues in groups | 94 |
 | Total events affected | 0 |
 
 ---
@@ -26,7 +26,7 @@
 - [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 2 groups, 6 issues
 - [dvo-writer](#dvo-writer) - 3 groups, 8 issues
 - [insights-results-aggregator](#insights-results-aggregator) - 2 groups, 12 issues
-- [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 11 issues
+- [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 10 issues
 - [parquet-factory](#parquet-factory) - 2 groups, 4 issues
 - [rules-processing](#rules-processing) - 1 groups, 2 issues
 - [rules-uploader](#rules-uploader) - 1 groups, 33 issues
@@ -227,7 +227,7 @@
 ## insights-results-aggregator-db-writer
 
 **Duplicate Groups:** 3
-**Issues in Groups:** 11
+**Issues in Groups:** 10
 **Total Events:** 0
 
 ### 🟢 LOW: Error: kafka server: Tried to send a message to a replica that is not the leader for some partition…
@@ -262,13 +262,12 @@
 
 ### 🟢 LOW: kafka: error while consuming ccx.ocp.results/0: EOF
 
-**Issues:** 3 | **Total Events:** 0
+**Issues:** 2 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
 | #4938005 | 5 | kafka: error while consuming ccx.ocp.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/4938005) |
 | #5006573 | 5 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/5006573) |
-| #4794125 | 10 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4794125) |
 
 **Recommendation:** Consider merging into [#4938005](https://glitchtip.devshift.net/ccx/issues/4938005) (highest event count)
 
