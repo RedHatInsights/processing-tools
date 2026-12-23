@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-22 04:12:06
+**Generated:** 2026-12-23 04:12:29
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -13,31 +13,31 @@
 | Metric | Value |
 |--------|-------|
 | Projects with duplicates | 10 |
-| Total duplicate groups | 21 |
-| Total issues in groups | 94 |
+| Total duplicate groups | 20 |
+| Total issues in groups | 90 |
 | Total events affected | 0 |
 
 ---
 
 ## Table of Contents
 
-- [ccx-notification-service](#ccx-notification-service) - 3 groups, 6 issues
+- [ccx-notification-service](#ccx-notification-service) - 2 groups, 4 issues
 - [ccx-notification-writer](#ccx-notification-writer) - 1 groups, 3 issues
 - [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 2 groups, 6 issues
 - [dvo-writer](#dvo-writer) - 3 groups, 8 issues
 - [insights-results-aggregator](#insights-results-aggregator) - 2 groups, 12 issues
 - [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 10 issues
-- [parquet-factory](#parquet-factory) - 2 groups, 4 issues
+- [parquet-factory](#parquet-factory) - 1 groups, 2 issues
 - [rules-processing](#rules-processing) - 1 groups, 2 issues
 - [rules-uploader](#rules-uploader) - 1 groups, 33 issues
-- [valkey-writer](#valkey-writer) - 3 groups, 10 issues
+- [valkey-writer](#valkey-writer) - 4 groups, 10 issues
 
 ---
 
 ## ccx-notification-service
 
-**Duplicate Groups:** 3
-**Issues in Groups:** 6
+**Duplicate Groups:** 2
+**Issues in Groups:** 4
 **Total Events:** 0
 
 ### 🟢 LOW: Error: dial tcp ...: connect: connection timed out
@@ -46,7 +46,7 @@
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
-| #4408130 | 2,647 | Error: read tcp 10.131.1.230:47006->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4408130) |
+| #4408130 | 2,678 | Error: read tcp 10.131.1.230:47006->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4408130) |
 | #4852265 | 132 | Error: dial tcp 10.0.216.215:5432: connect: connection ti... | [View](https://glitchtip.devshift.net/ccx/issues/4852265) |
 
 **Recommendation:** Consider merging into [#4408130](https://glitchtip.devshift.net/ccx/issues/4408130) (highest event count)
@@ -66,19 +66,6 @@
 
 ---
 
-### 🟢 LOW: Couldn't initialize Kafka producer with the provided config.
-
-**Issues:** 2 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #4619510 | 153 | Couldn't initialize Service Log producer with the provide... | [View](https://glitchtip.devshift.net/ccx/issues/4619510) |
-| #4933130 | 20 | Couldn't initialize Kafka producer with the provided config. | [View](https://glitchtip.devshift.net/ccx/issues/4933130) |
-
-**Recommendation:** Consider merging into [#4619510](https://glitchtip.devshift.net/ccx/issues/4619510) (highest event count)
-
----
-
 ## ccx-notification-writer
 
 **Duplicate Groups:** 1
@@ -91,11 +78,11 @@
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
+| #5006572 | 6 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/5006572) |
 | #4881799 | 5 | kafka: error while consuming ccx.ocp.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/4881799) |
 | #4794006 | 10 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4794006) |
-| #5006572 | 5 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/5006572) |
 
-**Recommendation:** Consider merging into [#4881799](https://glitchtip.devshift.net/ccx/issues/4881799) (highest event count)
+**Recommendation:** Consider merging into [#5006572](https://glitchtip.devshift.net/ccx/issues/5006572) (highest event count)
 
 ---
 
@@ -275,8 +262,8 @@
 
 ## parquet-factory
 
-**Duplicate Groups:** 2
-**Issues in Groups:** 4
+**Duplicate Groups:** 1
+**Issues in Groups:** 2
 **Total Events:** 0
 
 ### 🟢 LOW: Error: unexpected status code 503 while pushing to https://pushgateway.app-sre.devshift.net/metrics…
@@ -289,19 +276,6 @@
 | #5106235 | 1 | Error: unexpected status code 503 while pushing to https:... | [View](https://glitchtip.devshift.net/ccx/issues/5106235) |
 
 **Recommendation:** Consider merging into [#5106236](https://glitchtip.devshift.net/ccx/issues/5106236) (highest event count)
-
----
-
-### 🟢 LOW: Error: kafka server: Request was for a consumer group that is not coordinated by this broker
-
-**Issues:** 2 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #4939109 | 20 | Error: kafka server: Request was for a consumer group tha... | [View](https://glitchtip.devshift.net/ccx/issues/4939109) |
-| #4939113 | 20 | Error: kafka server: Request was for a consumer group tha... | [View](https://glitchtip.devshift.net/ccx/issues/4939113) |
-
-**Recommendation:** Consider merging into [#4939109](https://glitchtip.devshift.net/ccx/issues/4939109) (highest event count)
 
 ---
 
@@ -376,7 +350,7 @@
 
 ## valkey-writer
 
-**Duplicate Groups:** 3
+**Duplicate Groups:** 4
 **Issues in Groups:** 10
 **Total Events:** 0
 
@@ -409,16 +383,27 @@
 
 ### 🟢 LOW: kafka: error while consuming ccx.ocp.results/0: EOF
 
-**Issues:** 5 | **Total Events:** 0
+**Issues:** 3 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
+| #4881803 | 8 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4881803) |
 | #5073230 | 3 | kafka: error while consuming ccx.ocp.results/0: EOF | [View](https://glitchtip.devshift.net/ccx/issues/5073230) |
 | #4793697 | 6 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4793697) |
+
+**Recommendation:** Consider merging into [#4881803](https://glitchtip.devshift.net/ccx/issues/4881803) (highest event count)
+
+---
+
+### 🟢 LOW: kafka: error while consuming ccx.ocp.results/0: kafka server: Request exceeded the user-specified t…
+
+**Issues:** 2 | **Total Events:** 0
+
+| Issue ID | Events | Title | Link |
+|----------|--------|-------|------|
 | #5090607 | 1 | kafka: error while consuming ccx.ocp.results/0: kafka ser... | [View](https://glitchtip.devshift.net/ccx/issues/5090607) |
-| #4881803 | 7 | kafka: error while consuming ccx.ocp.results/0: dial tcp ... | [View](https://glitchtip.devshift.net/ccx/issues/4881803) |
 | #5031646 | 1 | kafka: error while consuming ccx.ocp.results/0: kafka ser... | [View](https://glitchtip.devshift.net/ccx/issues/5031646) |
 
-**Recommendation:** Consider merging into [#5073230](https://glitchtip.devshift.net/ccx/issues/5073230) (highest event count)
+**Recommendation:** Consider merging into [#5090607](https://glitchtip.devshift.net/ccx/issues/5090607) (highest event count)
 
 ---
