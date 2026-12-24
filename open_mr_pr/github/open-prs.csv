@@ -1,9 +1,10 @@
 repo,pr_id,title,date_created,url,author,ci_status,draft_status
-insights-results-aggregator,2837,chore(deps): update module github.com/pierrec/lz4/v4 to v4.2.0,2026-12-23T01:22:49Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2837,app/red-hat-konflux,failed,ready
-insights-results-aggregator-cleaner,1203,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.44.0,2026-12-23T01:11:12Z,https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1203,app/red-hat-konflux,ok,ready
-insights-content-template-renderer,771,Update pre-commit hook renovatebot/pre-commit-hooks to v45.44.0,2026-12-22T04:57:11Z,https://github.com/RedHatInsights/insights-content-template-renderer/pull/771,app/red-hat-konflux,ok,ready
+insights-results-aggregator,2840,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.44.5,2026-12-24T01:14:00Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2840,app/red-hat-konflux,failed,ready
+obsint-mocks,699,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.44.5,2026-12-24T00:52:54Z,https://github.com/RedHatInsights/obsint-mocks/pull/699,app/red-hat-konflux,ok,ready
+insights-results-aggregator-cleaner,1203,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.44.5,2026-12-23T01:11:12Z,https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1203,app/red-hat-konflux,ok,ready
+insights-content-template-renderer,771,Update pre-commit hook renovatebot/pre-commit-hooks to v45.44.3,2026-12-22T04:57:11Z,https://github.com/RedHatInsights/insights-content-template-renderer/pull/771,app/red-hat-konflux,ok,ready
 insights-operator-utils,1382,chore(deps): update pre-commit hooks,2026-12-22T00:46:31Z,https://github.com/RedHatInsights/insights-operator-utils/pull/1382,app/red-hat-konflux,ok,ready
-insights-results-aggregator-mock,1024,Update pre-commit hook renovatebot/pre-commit-hooks to v45.44.0,2026-12-22T00:46:30Z,https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/1024,app/red-hat-konflux,ok,ready
+insights-results-aggregator-mock,1024,Update pre-commit hook renovatebot/pre-commit-hooks to v45.44.5,2026-12-22T00:46:30Z,https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/1024,app/red-hat-konflux,ok,ready
 ccx-notification-writer,1032,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T12:01:32Z,https://github.com/RedHatInsights/ccx-notification-writer/pull/1032,juandspy,ok,draft
 ccx-notification-service,1307,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T12:01:26Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1307,juandspy,failed,draft
 content-service,1118,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T12:00:03Z,https://github.com/RedHatInsights/content-service/pull/1118,juandspy,ok,draft
@@ -12,7 +13,6 @@ insights-results-aggregator-exporter,1076,[CCXDEV-15307] Serve config via ClowdA
 insights-results-aggregator-cleaner,1197,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T11:59:38Z,https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1197,juandspy,ok,draft
 insights-operator-gathering-conditions-service,1138,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T11:46:14Z,https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1138,juandspy,ok,draft
 insights-results-aggregator,2830,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T11:44:32Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2830,juandspy,ok,draft
-insights-operator-utils,1380,fix(deps): update go dependencies,2026-12-18T04:57:37Z,https://github.com/RedHatInsights/insights-operator-utils/pull/1380,app/red-hat-konflux,ok,ready
 ocp-advisor-frontend,1261,fix(deps): update npm minor and patch dependencies,2026-12-18T01:58:54Z,https://github.com/RedHatInsights/ocp-advisor-frontend/pull/1261,app/red-hat-konflux,ok,ready
 insights-results-smart-proxy,1899,Update module golang.org/x/net to v0.64.0 [SECURITY],2026-12-11T02:30:03Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1899,app/red-hat-konflux,failed,ready
 insights-results-smart-proxy,1898,Update Ruby dependencies,2026-12-05T04:42:20Z,https://github.com/RedHatInsights/insights-results-smart-proxy/pull/1898,app/red-hat-konflux,failed,ready
