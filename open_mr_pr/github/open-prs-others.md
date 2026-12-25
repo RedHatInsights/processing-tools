@@ -1,6 +1,6 @@
 # Open Pull Requests (Others)
 
-*Last updated: 2026-12-24 04:07:56*
+*Last updated: 2026-12-25 04:07:53*
 
 **Total PRs: 10**
 
@@ -15,4 +15,4 @@
 | insights-operator-gathering-conditions-service | [1138](https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/1138) | [CCXDEV-15307] Serve config via ClowdApp ConfigMap | 2026-12-18 | juandspy | ✅ ok | draft |
 | insights-results-aggregator | [2830](https://github.com/RedHatInsights/insights-results-aggregator/pull/2830) | [CCXDEV-15307] Serve config via ClowdApp ConfigMap | 2026-12-18 | juandspy | ✅ ok | draft |
 | insights-results-aggregator-mock | [955](https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/955) | Restore YAML v3 dependency for viper compatibility | 2026-11-09 | platex-rehor-bot | ✅ ok | draft |
-| insights-operator-gathering-conditions-service | [371](https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/371) | Drop legacy building | 2025-03-28 | ikerreyes | ❌ failed | draft |
+| insights-operator-gathering-conditions-service | [371](https://github.com/RedHatInsights/insights-operator-gathering-conditions-service/pull/371) | Drop legacy building | 2025-03-28 | ikerreyes | ✅ ok | draft |
