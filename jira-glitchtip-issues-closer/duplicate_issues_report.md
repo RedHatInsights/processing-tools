@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-25 04:12:37
+**Generated:** 2026-12-26 04:12:15
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -13,20 +13,20 @@
 | Metric | Value |
 |--------|-------|
 | Projects with duplicates | 10 |
-| Total duplicate groups | 20 |
-| Total issues in groups | 90 |
+| Total duplicate groups | 18 |
+| Total issues in groups | 77 |
 | Total events affected | 0 |
 
 ---
 
 ## Table of Contents
 
-- [ccx-notification-service](#ccx-notification-service) - 2 groups, 4 issues
+- [ccx-notification-service](#ccx-notification-service) - 1 groups, 2 issues
 - [ccx-notification-writer](#ccx-notification-writer) - 1 groups, 3 issues
 - [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 2 groups, 6 issues
-- [dvo-writer](#dvo-writer) - 3 groups, 8 issues
-- [insights-results-aggregator](#insights-results-aggregator) - 2 groups, 12 issues
-- [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 10 issues
+- [dvo-writer](#dvo-writer) - 3 groups, 7 issues
+- [insights-results-aggregator](#insights-results-aggregator) - 1 groups, 3 issues
+- [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 9 issues
 - [parquet-factory](#parquet-factory) - 1 groups, 2 issues
 - [rules-processing](#rules-processing) - 1 groups, 2 issues
 - [rules-uploader](#rules-uploader) - 1 groups, 33 issues
@@ -36,22 +36,9 @@
 
 ## ccx-notification-service
 
-**Duplicate Groups:** 2
-**Issues in Groups:** 4
+**Duplicate Groups:** 1
+**Issues in Groups:** 2
 **Total Events:** 0
-
-### 🟢 LOW: Error: dial tcp ...: connect: connection timed out
-
-**Issues:** 2 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #4408130 | 2,707 | Error: read tcp 10.131.1.230:47006->10.0.216.215:5432: re... | [View](https://glitchtip.devshift.net/ccx/issues/4408130) |
-| #4852265 | 132 | Error: dial tcp 10.0.216.215:5432: connect: connection ti... | [View](https://glitchtip.devshift.net/ccx/issues/4852265) |
-
-**Recommendation:** Consider merging into [#4408130](https://glitchtip.devshift.net/ccx/issues/4408130) (highest event count)
-
----
 
 ### 🟢 LOW: Error: kafka server: Tried to send a message to a replica that is not the leader for some partition…
 
@@ -127,7 +114,7 @@
 ## dvo-writer
 
 **Duplicate Groups:** 3
-**Issues in Groups:** 8
+**Issues in Groups:** 7
 **Total Events:** 0
 
 ### 🟢 LOW: Error: kafka server: Tried to send a message to a replica that is not the leader for some partition…
@@ -145,13 +132,12 @@
 
 ### 🟢 LOW: Error: sql: database is closed
 
-**Issues:** 3 | **Total Events:** 0
+**Issues:** 2 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
 | #4965657 | 9 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4965657) |
 | #4976627 | 2 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4976627) |
-| #4965656 | 8 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4965656) |
 
 **Recommendation:** Consider merging into [#4965657](https://glitchtip.devshift.net/ccx/issues/4965657) (highest event count)
 
@@ -173,48 +159,28 @@
 
 ## insights-results-aggregator
 
-**Duplicate Groups:** 2
-**Issues in Groups:** 12
+**Duplicate Groups:** 1
+**Issues in Groups:** 3
 **Total Events:** 0
 
 ### 🟢 LOW: Error: pq: password authentication failed for user "postgres" (28P01)
 
-**Issues:** 10 | **Total Events:** 0
+**Issues:** 3 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
 | #4975049 | 2 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4975049) |
 | #4974959 | 512 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974959) |
 | #4975050 | 2 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4975050) |
-| #4974960 | 192 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974960) |
-| #4974997 | 13 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974997) |
-| #4974998 | 13 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974998) |
-| #4975000 | 2 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4975000) |
-| #4974999 | 2 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974999) |
-| #4975051 | 4 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4975051) |
-| #4974985 | 4 | Error: pq: password authentication failed for user "postg... | [View](https://glitchtip.devshift.net/ccx/issues/4974985) |
 
 **Recommendation:** Consider merging into [#4975049](https://glitchtip.devshift.net/ccx/issues/4975049) (highest event count)
-
----
-
-### 🟢 LOW: Error: sql: database is closed
-
-**Issues:** 2 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #5009306 | 1 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/5009306) |
-| #4975762 | 1 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4975762) |
-
-**Recommendation:** Consider merging into [#5009306](https://glitchtip.devshift.net/ccx/issues/5009306) (highest event count)
 
 ---
 
 ## insights-results-aggregator-db-writer
 
 **Duplicate Groups:** 3
-**Issues in Groups:** 10
+**Issues in Groups:** 9
 **Total Events:** 0
 
 ### 🟢 LOW: Error: kafka server: Tried to send a message to a replica that is not the leader for some partition…
@@ -232,7 +198,7 @@
 
 ### 🟢 LOW: Error: sql: database is closed
 
-**Issues:** 6 | **Total Events:** 0
+**Issues:** 5 | **Total Events:** 0
 
 | Issue ID | Events | Title | Link |
 |----------|--------|-------|------|
@@ -241,7 +207,6 @@
 | #4127668 | 1,675 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4127668) |
 | #4959747 | 2 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4959747) |
 | #4768423 | 8 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4768423) |
-| #4866428 | 2 | Error: sql: database is closed | [View](https://glitchtip.devshift.net/ccx/issues/4866428) |
 
 **Recommendation:** Consider merging into [#4293672](https://glitchtip.devshift.net/ccx/issues/4293672) (highest event count)
 
