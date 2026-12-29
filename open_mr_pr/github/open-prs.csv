@@ -1,9 +1,9 @@
 repo,pr_id,title,date_created,url,author,ci_status,draft_status
-insights-results-aggregator,2848,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.51.1,2026-12-28T00:33:17Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2848,app/red-hat-konflux,failed,ready
-insights-content-template-renderer,774,Update pre-commit hook renovatebot/pre-commit-hooks to v45.51.1,2026-12-27T04:25:32Z,https://github.com/RedHatInsights/insights-content-template-renderer/pull/774,app/red-hat-konflux,failed,ready
-insights-operator-utils,1385,chore(deps): update go dependencies,2026-12-27T00:37:15Z,https://github.com/RedHatInsights/insights-operator-utils/pull/1385,app/red-hat-konflux,ok,ready
-obsint-mocks,705,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.51.1,2026-12-26T04:37:43Z,https://github.com/RedHatInsights/obsint-mocks/pull/705,app/red-hat-konflux,ok,ready
-insights-operator-utils,1382,chore(deps): update pre-commit hooks,2026-12-22T00:46:31Z,https://github.com/RedHatInsights/insights-operator-utils/pull/1382,app/red-hat-konflux,ok,ready
+obsint-mocks,707,chore(deps): update go dependencies,2026-12-29T00:34:50Z,https://github.com/RedHatInsights/obsint-mocks/pull/707,app/red-hat-konflux,failed,ready
+insights-results-aggregator-cleaner,1208,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.53.0,2026-12-28T04:30:58Z,https://github.com/RedHatInsights/insights-results-aggregator-cleaner/pull/1208,app/red-hat-konflux,ok,ready
+insights-results-aggregator,2848,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.51.3,2026-12-28T00:33:17Z,https://github.com/RedHatInsights/insights-results-aggregator/pull/2848,app/red-hat-konflux,failed,ready
+insights-content-template-renderer,774,Update pre-commit hook renovatebot/pre-commit-hooks to v45.53.0,2026-12-27T04:25:32Z,https://github.com/RedHatInsights/insights-content-template-renderer/pull/774,app/red-hat-konflux,ok,ready
+obsint-mocks,705,chore(deps): update pre-commit hook renovatebot/pre-commit-hooks to v45.53.0,2026-12-26T04:37:43Z,https://github.com/RedHatInsights/obsint-mocks/pull/705,app/red-hat-konflux,ok,ready
 insights-results-aggregator-mock,1024,Update pre-commit hook renovatebot/pre-commit-hooks to v45.51.1,2026-12-22T00:46:30Z,https://github.com/RedHatInsights/insights-results-aggregator-mock/pull/1024,app/red-hat-konflux,ok,ready
 ccx-notification-writer,1032,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T12:01:32Z,https://github.com/RedHatInsights/ccx-notification-writer/pull/1032,juandspy,ok,draft
 ccx-notification-service,1307,[CCXDEV-15307] Serve config via ClowdApp ConfigMap,2026-12-18T12:01:26Z,https://github.com/RedHatInsights/ccx-notification-service/pull/1307,juandspy,failed,draft
