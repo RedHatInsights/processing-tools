@@ -32,6 +32,9 @@ Full documentation for the CLI can be found in https://developer.atlassian.com/c
 
 The user also needs `syft` installed to be able to inspect the images. Please
 ask the user to follow https://github.com/anchore/syft if they don't have it installed.
+For published container image checks, `skopeo`, `tar`, and `curl` may also be
+required. Do not print or paste environment variables, Authorization headers, or
+sandbox credential placeholders into the conversation or task evidence.
 
 ## Step 0: Find CVEs to triage
 
@@ -113,6 +116,70 @@ Determine whether this project is affected:
    If the package is there, it means it is installed at build time and may need
    to be fixed by a rebuilt or enforcing a newer version in the Dockerfile.
    Otherwise, the component is not affected.
+
+### Lightwell / Python wheel artifact handling
+
+If the investigation appears to require the Lightwell Python packaging index
+(for example a Lightwell URL, source archive, wheel, or hashed Lightwell
+lockfile needs confirmation), probe access with `curl` before any artifact
+download. Use the services gateway origin from `EXECUTOR_HTTP_URL` and pass the
+existing sandbox bearer from `EXECUTOR_TOKEN` only as an Authorization header;
+do not echo either value:
+
+```bash
+origin="${EXECUTOR_HTTP_URL%/executor/execute}"
+curl --fail-with-body --silent --show-error --location \
+  --connect-timeout 15 --max-time 60 --range 0-0 \
+  --header "Authorization: Bearer ${EXECUTOR_TOKEN}" \
+  --output /dev/null \
+  --write-out 'HTTP %{http_code} %{url_effective}\n' \
+  "${origin}/packages-redhat/lightwell/python/validated/simple/<normalized-package>/"
+```
+
+For a known artifact path, probe the gateway-relative artifact path:
+
+```bash
+origin="${EXECUTOR_HTTP_URL%/executor/execute}"
+curl --fail-with-body --silent --show-error --location \
+  --connect-timeout 15 --max-time 60 --range 0-0 \
+  --header "Authorization: Bearer ${EXECUTOR_TOKEN}" \
+  --output /dev/null \
+  --write-out 'HTTP %{http_code} %{url_effective}\n' \
+  "${origin}/packages-redhat/api/pulp-content/lightwell/python/validated/<artifact>"
+```
+
+If the probe succeeds and the artifact remains necessary, download with:
+
+```bash
+origin="${EXECUTOR_HTTP_URL%/executor/execute}"
+curl --fail-with-body --silent --show-error --location \
+  --connect-timeout 15 --max-time 120 \
+  --header "Authorization: Bearer ${EXECUTOR_TOKEN}" \
+  --output /tmp/opencode/<artifact> \
+  "${origin}/packages-redhat/api/pulp-content/lightwell/python/validated/<artifact>"
+```
+
+Record only the HTTP status, request path, and sanitized error class. If the
+user says to skip Lightwell, or the probe fails, do not keep retrying
+Lightwell/package-index access.
+
+For Rust-code CVEs that may be embedded in Python wheels/native extensions, scan
+the published container image directly. Use the exact published image tag/digest
+and platform in scope:
+
+```bash
+syft <published-image-ref> --from registry -o json > /tmp/opencode/syft.json
+grype <published-image-ref> --from registry -o json > /tmp/opencode/grype.json
+```
+
+Then statically inspect the runtime filesystem for Python native extensions and
+Rust crate evidence (for example crate-name strings with both hyphen and
+underscore forms, Cargo files, and Cargo-auditable `.dep-v0` metadata). Do not
+execute image binaries. Treat a positive match as runtime evidence. Treat a
+negative string/metadata scan as negative observable evidence only: for stripped
+Rust extensions, record the remaining limitation unless exact Cargo-auditable
+inventory, exact build lockfile, or equivalent supplier/build metadata proves
+absence for those runtime binaries.
 
 ## Step 3: Present Assessment
 
