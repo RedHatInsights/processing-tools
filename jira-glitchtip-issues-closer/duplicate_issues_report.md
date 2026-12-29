@@ -1,6 +1,6 @@
 # Potential Duplicate Issues Report
 
-**Generated:** 2026-12-28 04:14:25
+**Generated:** 2026-12-29 04:21:16
 **Glitchtip Instance:** glitchtip.devshift.net
 **Organization:** ccx
 **Similarity Threshold:** 65%
@@ -13,8 +13,8 @@
 | Metric | Value |
 |--------|-------|
 | Projects with duplicates | 10 |
-| Total duplicate groups | 17 |
-| Total issues in groups | 75 |
+| Total duplicate groups | 16 |
+| Total issues in groups | 71 |
 | Total events affected | 0 |
 
 ---
@@ -23,7 +23,7 @@
 
 - [ccx-notification-service](#ccx-notification-service) - 1 groups, 2 issues
 - [ccx-notification-writer](#ccx-notification-writer) - 1 groups, 3 issues
-- [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 2 groups, 6 issues
+- [ccx-upgrades-data-eng](#ccx-upgrades-data-eng) - 1 groups, 2 issues
 - [dvo-writer](#dvo-writer) - 2 groups, 5 issues
 - [insights-results-aggregator](#insights-results-aggregator) - 1 groups, 3 issues
 - [insights-results-aggregator-db-writer](#insights-results-aggregator-db-writer) - 3 groups, 9 issues
@@ -75,8 +75,8 @@
 
 ## ccx-upgrades-data-eng
 
-**Duplicate Groups:** 2
-**Issues in Groups:** 6
+**Duplicate Groups:** 1
+**Issues in Groups:** 2
 **Total Events:** 0
 
 ### 🟢 LOW: ConnectionError: HTTPConnectionPool(host='ccx-upgrades-inference-svc', port=8000): Max retries exce…
@@ -89,25 +89,6 @@
 | #4693164 | 35 | ConnectionError: HTTPConnectionPool(host='ccx-upgrades-in... | [View](https://glitchtip.devshift.net/ccx/issues/4693164) |
 
 **Recommendation:** Consider merging into [#4693160](https://glitchtip.devshift.net/ccx/issues/4693160) (highest event count)
-
----
-
-### 🟢 LOW: Unable to update SSO token: Error refreshing the token: (unauthorized_client) Invalid client or Inv…
-
-**Issues:** 4 | **Total Events:** 0
-
-| Issue ID | Events | Title | Link |
-|----------|--------|-------|------|
-| #4989244 | 169 | Unable to update SSO token: Error refreshing the token:
-(... | [View](https://glitchtip.devshift.net/ccx/issues/4989244) |
-| #4989245 | 83 | Unable to update SSO token: Error refreshing the token:
-(... | [View](https://glitchtip.devshift.net/ccx/issues/4989245) |
-| #4989223 | 261 | Unable to update SSO token: Error refreshing the token:
-(... | [View](https://glitchtip.devshift.net/ccx/issues/4989223) |
-| #4989224 | 168 | Unable to update SSO token: Error refreshing the token:
-(... | [View](https://glitchtip.devshift.net/ccx/issues/4989224) |
-
-**Recommendation:** Consider merging into [#4989244](https://glitchtip.devshift.net/ccx/issues/4989244) (highest event count)
 
 ---
 
